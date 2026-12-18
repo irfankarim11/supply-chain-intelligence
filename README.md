@@ -17,8 +17,7 @@ Logistics / Supply Chain
 ---
 
 ## Architecture
-The system uses 4 agents orchestrated via 
-Google Antigravity:
+The system uses 4 agents orchestrated
 
 1. Content Ingest Agent
    Reads 5 data sources and extracts signals
@@ -100,14 +99,6 @@ and showing measurable state change.
 
 ---
 
-## Cost and Scalability
-- Cost per agent run: approximately $0.02
-- 10x scale: system handles 50 sources 
-  with same architecture
-- 100x scale: parallel agent conversations
-  in Antigravity handle 500 sources
-
----
 
 ## Limitations
 - Data sources are mock, not live APIs
