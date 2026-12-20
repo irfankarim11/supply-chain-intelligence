@@ -4,10 +4,7 @@
 ---
 
 ## Project Overview
-An agentic AI system that ingests multiple 
-logistics data sources, detects contradictions, 
-generates a constrained action plan, simulates 
-execution, and shows measurable outcome changes.
+An AI system that collects logistics data from different sources, finds mistakes or conflicting information, creates a safe action plan, tests the plan, and shows the results.
 
 ---
 
