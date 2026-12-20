@@ -27,6 +27,7 @@ Creates a 5-step action plan while keeping the total budget under PKR 500,000.
 
 4\. **Simulation Agent**\
 Tests the planned actions, handles possible problems, and shows the results before and after the actions.
+
 ---
 
 ## How Google Antigravity Is Used
