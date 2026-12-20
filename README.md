@@ -16,22 +16,17 @@ Logistics / Supply Chain
 ## Architecture
 The system uses 4 agents orchestrated
 
-1. Content Ingest Agent
-   Reads 5 data sources and extracts signals
-   with credibility scores
+1\. **Content Ingest Agent**\
+Collects information from 5 different sources and checks how reliable each source is.
 
-2. Insight & Contradiction Detector
-   Identifies conflicting sources, flags stale
-   data, generates core insight and risk level
+2\. **Insight & Contradiction Detector**\
+Finds different or conflicting information, detects outdated data, and identifies possible risks.
 
-3. Action Planner Agent
-   Generates 5-step action chain within
-   PKR 500,000 budget constraint
+3\. **Action Planner Agent**\
+Creates a 5-step action plan while keeping the total budget under PKR 500,000.
 
-4. Simulation Agent
-   Executes actions, handles failures,
-   shows before vs after state change
-
+4\. **Simulation Agent**\
+Tests the planned actions, handles possible problems, and shows the results before and after the actions.
 ---
 
 ## How Google Antigravity Is Used
