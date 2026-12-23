@@ -103,8 +103,6 @@ and showing measurable state change.
 
 ## Team
 [Team Name: CodeWeaver]
-[Members Name: Irfan Karim, Haider Anjum]
+[Team Lead: Irfan Karim]
 
-## Downloads
-Full app and demo video available here:
-[Google Drive - CodeWeaver Submission]( https://drive.google.com/drive/folders/1Z21dACYcviPpZhHjWPKV_i5F0VhUTarf?usp=sharing )
+
